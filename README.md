@@ -16,7 +16,7 @@ Create an empty repo named ticket-categoriser on github.com, then:
     git add .
     git commit -m "Ticket categoriser"
     git branch -M main
-    git remote add origin https://github.com/YOUR-USERNAME/ticket-categoriser.git
+    git remote add origin https://github.com/subanthana-cse/ticket-categoriser.git
     git push -u origin main
 
 ## Deploy
