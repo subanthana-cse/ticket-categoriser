@@ -1,6 +1,8 @@
 # Customer Support Ticket Categoriser (Team 06)
 TF-IDF + Multinomial Naive Bayes + Streamlit.
 
+**Live app:** https://ticket-categoriser-2hqwds6dbrzrvsvcegrurn.streamlit.app/
+
 ## Run in VS Code (Windows terminal)
     python -m venv venv
     venv\Scripts\activate
